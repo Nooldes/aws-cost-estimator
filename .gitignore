@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+report.csv
+.env
+.aws/

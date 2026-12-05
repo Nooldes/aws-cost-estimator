@@ -1,0 +1,7 @@
+name,instance_type,count,hours_per_month
+web servers,t3.medium,3,730
+api server,m5.large,2,730
+batch jobs,c5.xlarge,1,200
+dev box,t3.small,1,160
+typo example,t3.mediumm,1,730
+bad hours example,t3.micro,1,900
